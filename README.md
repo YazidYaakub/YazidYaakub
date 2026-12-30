@@ -1,6 +1,6 @@
 # Hi, I'm Yazid
 
-I'm a data engineer in Malaysia (UTC+8). I've worked with data since 2020, first in oil and gas, then in fintech. I'm open to remote roles in any time zone.
+I'm a data engineer in Malaysia. I build pipelines that turn messy data into something people can use, from oil-well reports and financial data to satellite images. These days I work on AI for customer experience (CX).
 
 Alongside work, I'm studying part-time for a Bachelor of Computer Science (Hons.) at UiTM.
 
@@ -12,6 +12,10 @@ Alongside work, I'm studying part-time for a Bachelor of Computer Science (Hons.
 
 ## Tools
 
-Python, SQL, Spark, Airflow, Dagster, dbt, StarRocks, PostgreSQL, PostGIS, Databricks, Docker, Terraform
+- **Languages:** Python, SQL
+- **Pipelines:** Airflow, Dagster, dbt, SeaTunnel
+- **Processing and storage:** Spark, Databricks, Delta Lake, StarRocks, PostgreSQL, DuckDB
+- **Geospatial:** Apache Sedona, PostGIS, GeoParquet
+- **Cloud and setup:** Azure, AWS, Docker, Kubernetes, Terraform
 
 [Portfolio](https://yazidyaakub.github.io/) · [LinkedIn](https://www.linkedin.com/in/yazidyaakub/)
